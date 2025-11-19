@@ -810,7 +810,7 @@ function togle(){
   let btn=document.getElementById("theme");
   if (btn.innerText==="🌙"){
     document.body.style.background='black';
-    document.body.style.color='white';
+   
    
 
     btn.innerText="☀️";
